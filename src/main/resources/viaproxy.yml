@@ -1,0 +1,5 @@
+name: "Java2Eagler"
+version: "${version}"
+author: "Goeroesmonk"
+main: "io.github.goeroesmonk.java2eagler.Java2EaglerPlugin"
+min-version: "3.4.0"
